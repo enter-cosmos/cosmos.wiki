@@ -1,5 +1,3 @@
-# Authentication
-
 ### createSession
   ````graphql
   mutation createSession($email: String!) {
